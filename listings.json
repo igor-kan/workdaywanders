@@ -1,0 +1,14 @@
+[
+  {
+    "listing": "/posts/index.html",
+    "items": [
+      "/posts/coming-soon/index.html"
+    ]
+  },
+  {
+    "listing": "/index.html",
+    "items": [
+      "/posts/coming-soon/index.html"
+    ]
+  }
+]
