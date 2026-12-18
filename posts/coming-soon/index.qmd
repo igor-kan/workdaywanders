@@ -1,0 +1,38 @@
+---
+title: "Coming soon"
+subtitle: "Finding adventure in ordinary routines"
+description: "Workday Wanders explores city streets, local haunts, and the hidden joys of ordinary routines, proving that adventure is not just for weekends or faraway places."
+author: "Igor Kan"
+date: "2025-08-06"
+categories: ["Workday Wanders"]
+format:
+  html:
+    toc: true
+    toc-depth: 3
+---
+
+::: {.callout-note}
+## Coming soon
+
+**Workday Wanders** is preparing its first issues. This page will be updated as posts are published on the [Substack publication](https://workdaywanders.substack.com).
+:::
+
+## About Workday Wanders
+
+Workday Wanders explores city streets, local haunts, and the hidden joys of ordinary routines, proving that adventure is not just for weekends or faraway places.
+
+## Planned themes
+
+- City streets
+- Local haunts
+- Everyday routines
+- Micro-adventures
+- Noticing the familiar
+
+## Original post
+
+The original Substack placeholder reads: *"Coming soon"*.
+
+## Revision history
+
+- v1.0.0 - 2025-08-06

@@ -1,0 +1,35 @@
+---
+title: "Workday Wanders"
+subtitle: "Finding adventure in ordinary routines"
+page-layout: full
+listing:
+  contents: "posts/*/index.qmd"
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: [date, title]
+  filter-ui: true
+  fields: [date, title, categories]
+---
+
+::: {.hero-banner}
+# Workday Wanders
+### Finding adventure in ordinary routines
+:::
+
+::: {.callout-note}
+## About this archive
+This site mirrors the Substack publication [Workday Wanders](https://workdaywanders.substack.com) and publishes each post in Quarto format, preserving the original essay and adding expanded material—code, equations, tables, and worked examples—that did not fit the newsletter format.
+:::
+
+## About
+
+Workday Wanders explores city streets, local haunts, and the hidden joys of ordinary routines, proving that adventure is not just for weekends or faraway places.
+
+## What you will find
+
+- City streets
+- Local haunts
+- Everyday routines
+- Micro-adventures
+- Noticing the familiar
